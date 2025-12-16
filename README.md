@@ -68,9 +68,19 @@ good locations for this:
 - _The Den_ (Station, Wolf System)  
   In the Trade Authority shop
 - _The Key_ (Station, Kryx System)  
-  Several shops available, but only during the Crimson Fleet mission arc
+  Several shops are available, but only during the Crimson Fleet mission arc
 
 ## Tips and tricks
+
+### Placing objects
+
+There are two ways to place objects:
+
+1. In a build area (ship / outpost / apartment): Go into build mode, then move
+   them with the build tool. They will automatically be rotated to be upright.
+2. Anywhere else: Hover over the object, press and hold E to lift the object.
+   Press the left and right mouse buttons to rotate the object. Press shift
+   to cycle through horizontal and vertical rotation axis.
 
 ### Dropping many items at once
 
