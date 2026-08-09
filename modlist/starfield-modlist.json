@@ -1,0 +1,1841 @@
+{
+    "game": "starfield",
+    "databaseDate": "2026-08-09T16:38:00.000000 UTC",
+    "exportDate": "2026-08-09T16:38:10.912855 UTC",
+    "categories": {
+        "Characters": [
+            "Graphics - Hadrian Sanon Redone",
+            "Graphics - Various Crew",
+            "Graphics - Various Crew - Amazon Crew",
+            "NPCs - Better Crowd Citizens"
+        ],
+        "Clothing": [
+            "Apparel - Buy Swimsuits",
+            "Apparel - Eit Clothiers Plus",
+            "Apparel - Fragile suit",
+            "Apparel - Green Saree",
+            "Apparel - KZ Aggregation of Scraps AIO",
+            "Apparel - KZ Bounty Hunter",
+            "Apparel - KZ Constellation",
+            "Apparel - KZ Corsairs",
+            "Apparel - KZ Ecliptic",
+            "Apparel - KZ Mantis 2.0",
+            "Apparel - KZ Mercenary",
+            "Apparel - KZ Tachyonic Core Arsenal",
+            "Apparel - KZ Techno-Corporate Repository",
+            "Apparel - KZ Venatorial Frontiers Armory",
+            "Apparel - Nanosuit - Female",
+            "Apparel - Nanosuit - Female - White Recolor",
+            "Apparel - Ombre Hair Colours",
+            "Apparel - ZoNE79 ClothingPack - Standalone",
+            "YY - Apparel - Concept Art Sarah Outfit"
+        ],
+        "Companions": [
+            "Gameplay - Jessamine For All",
+            "Gameplay - Visible Companion Affinity"
+        ],
+        "Environment": [
+            "World Building - Gagarin - New Dawn",
+            "World Building - Heart of Cydonia"
+        ],
+        "Gameplay": [
+            "Gameplay - Better Sprint Costs - 75 percent oxygen cost reduction",
+            "Gameplay - Choose your companion",
+            "Gameplay - Easy Digipick",
+            "Gameplay - Faster Waiting and Sleeping",
+            "Gameplay - Fast Travel To Unknown",
+            "Gameplay - Increased Bounties",
+            "Gameplay - Minimum Enemy Level",
+            "Gameplay - More Rewarding Main Quests",
+            "Gameplay - Perk Up - Richer Galaxy",
+            "Gameplay - Player - Health Increase After Level 100",
+            "Gameplay - Player - Less Heinous Leveling XP Curve",
+            "Gameplay - Polyamory",
+            "Gameplay - Richer Merchants",
+            "Gameplay - Road To The Stars ",
+            "Gameplay - Ships - More Ownable Ships",
+            "Gameplay - Ships - No Reactor Class Requirement",
+            "Gameplay - Ships - Power Allocation Fix",
+            "Gameplay - Ships - Seizure Of Ships",
+            "Gameplay - Ships - Sit to Add Ship to Fleet",
+            "Gameplay - Smarter Spacesuit Auto-Hide",
+            "NPCs - Better NPCs"
+        ],
+        "Items": [
+            "Crafting - Armor and Clothing Crafting",
+            "Crafting - Capital Planet Desktop Globes",
+            "Crafting - Galactic Junk Recycler",
+            "Crafting - Grogu Plushie",
+            "Crafting - More Brewable Teas and Coffees",
+            "Crafting - Primers And Diodes",
+            "Crafting - Simple Digipick Crafting",
+            "Renaming - Marked Landmark Books"
+        ],
+        "Miscellaneous": [
+            "Quests - New Landmark Books and Quests",
+            "World Building - Lodge Renovations",
+            "YY - Patches - Baka Quick Full Saves"
+        ],
+        "Modders Resources": [
+            "Patches - Address Library for SFSE Plugins",
+            "Patches - Console Command Runner"
+        ],
+        "Perks and Skills": [
+            "Gameplay - Chameleon Improved"
+        ],
+        "Settlements": [
+            "Building - Better Buildable Walls and Doors with Filler Lights",
+            "Building - Better Living - More buildable decorations",
+            "Building - Fish Tank Outpost Decoration",
+            "Building - Functional Decor",
+            "Building - More Buildable Mission Boards",
+            "Building - Outposts - Build Area x2",
+            "Building - Outposts - Pegasus Botanics and Utilities",
+            "Building - Outposts - Place Anywhere",
+            "Building - Outposts - Shipbuilder Unlocked",
+            "Building - Showers",
+            "Building - Vending Machines",
+            "Graphics - Unlockable Max Rank Skill Posters ",
+            "Patches - Unlimited Mannequins",
+            "Ships - Signs "
+        ],
+        "Ships": [
+            "Building - Ships - Builder Configurator",
+            "Building - Ships - Builder Configurator - Falkland Patch",
+            "Building - Ships - Builder Configurator - Shattered Space Patch",
+            "Building - Ships - Furnish Your Fleet Furniture",
+            "Building - Ships - Stroud Premium Edition",
+            "Building - Ships - TN's Mods - All In One",
+            "Building - Ships - TN's Mods - Falkland Systems Patch",
+            "Building - Ships - TN's Mods - Stroud Patch",
+            "Gameplay - Ships - Immersive Landing Ramps",
+            "Gameplay - Ships - Landing Bay Cargo Access",
+            "UI - Better Ship Part Flips ",
+            "UI - Better Ship Part Snaps",
+            "UI - Ship Builder Categories"
+        ],
+        "Unknown": [
+            "Apparel - KZ United Colonies Depository",
+            "Crafting - Xeno's Craftable X-Tech",
+            "Gameplay - Items - Decent Unique Weapons",
+            "Gameplay - Player - Variable Progression Settings",
+            "UI - Astral UI ",
+            "UI - Astral UI - Quicklist Addon",
+            "World Building - Mac Tec - Space Station",
+            "World Building - New Homestead Eternal"
+        ],
+        "User Interface": [
+            "Graphics - HUD - Show Power Name",
+            "Graphics - Show Location Names",
+            "Graphics - Show Star Names",
+            "Renaming - Snow Globes - Eli",
+            "UI - Day Length Messages",
+            "YY - Graphics - HUD - Enhanced Player Boostbar",
+            "YY - Renaming - Clutter Description Overhaul - CDO"
+        ],
+        "Utilities": [
+            "Patches - Baka Achievement Enabler",
+            "Patches - CharGenMenu",
+            "Patches - ClickLight - Highlight Objects Clicked in Console",
+            "Patches - Console Output To File",
+            "Patches - Starfield Community Patch",
+            "Patches - Starfield Script Extender",
+            "Patches - Trackers Alliance Fix",
+            "Starfield Load Order Keeper - SLOK Portable",
+            "YY - Patches - Real Time Form Patcher",
+            "YY UI - Longer Ship Name"
+        ],
+        "Visuals": [
+            "Gameplay - Ships - More Immersive Landings And Takeoffs",
+            "Graphics - Beyond the Stars - Realistic Starfield Posters",
+            "Graphics - Crowd NPC eye Ambient occlusion Fix",
+            "Graphics - Docking Animation Color Correction LUT",
+            "Graphics - Effect Textures Enhanced - EXE",
+            "Graphics - Enhanced Color Grading and Black Levels - SGS's LUTs - Strength 50",
+            "Graphics - Enhanced Female Skin - Starqueen",
+            "Graphics - Female Eyelashes HD",
+            "Graphics - Furniture Redone - 2K",
+            "Graphics - Hello Kitty Sanitation Robot",
+            "Graphics - Precious Metal Credsticks",
+            "Graphics - SavrenX - Cave and Ice",
+            "Graphics - SavrenX - Cave Wetness",
+            "Graphics - SavrenX - Crisp Flora",
+            "Graphics - SavrenX - Hair 1K",
+            "Graphics - SavrenX - HD Crowd Optimized",
+            "Graphics - SavrenX - Starfield HD NPC",
+            "Graphics - SavrenX - Stone",
+            "Graphics - Sexy Real Magazines",
+            "Graphics - Starfield HD Reworked Project 1.0",
+            "Graphics - TigerMagazinesVol2",
+            "Patches - Galactic Mesh Fixes "
+        ],
+        "Weapons": [
+            "Skins - Constellation LaserCutter - Textures",
+            "Skins - Constellation LaserCutter Immersive",
+            "Skins - Fallout LaserCutter - Textures",
+            "Skins - Ryujin CombaTech - Textures -",
+            "Skins - Ryujn CombaTech Immersive",
+            "Skins - Wasp Unlocked",
+            "Skins - Weapon Skin Expansion"
+        ]
+    },
+    "tags": {
+        "AddressLibrary": [
+            "Patches - Console Command Runner"
+        ],
+        "BAT": [
+            "Gameplay - Better Sprint Costs - 75 percent oxygen cost reduction"
+        ],
+        "Body": [
+            "Graphics - Enhanced Female Skin - Starqueen",
+            "Graphics - Female Eyelashes HD"
+        ],
+        "Books": [
+            "Renaming - Marked Landmark Books"
+        ],
+        "CCR": [
+            "Patches - ClickLight - Highlight Objects Clicked in Console",
+            "Patches - Console Command Runner"
+        ],
+        "Companions": [
+            "Gameplay - Jessamine For All"
+        ],
+        "Console": [
+            "Building - Outposts - Place Anywhere"
+        ],
+        "Core": [
+            "Gameplay - Fast Travel To Unknown",
+            "Patches - Address Library for SFSE Plugins",
+            "Patches - Starfield Script Extender"
+        ],
+        "Core2": [
+            "Gameplay - Easy Digipick",
+            "Gameplay - Player - Less Heinous Leveling XP Curve",
+            "Gameplay - Player - Variable Progression Settings",
+            "Gameplay - Ships - No Reactor Class Requirement",
+            "Patches - CharGenMenu",
+            "Patches - Console Command Runner"
+        ],
+        "INI": [
+            "Gameplay - Perk Up - Richer Galaxy"
+        ],
+        "Installer": [
+            "Gameplay - Richer Merchants",
+            "Gameplay - Ships - More Immersive Landings And Takeoffs",
+            "Graphics - Enhanced Female Skin - Starqueen",
+            "Graphics - Show Star Names"
+        ],
+        "ItemCodes": [
+            "Apparel - Nanosuit - Female (Standalone)",
+            "Crafting - Grogu Plushie"
+        ],
+        "NEW": [
+            "Apparel - KZ United Colonies Depository",
+            "Apparel - KZ Venatorial Frontiers Armory",
+            "Building - Functional Decor",
+            "Building - Outposts - Place Anywhere",
+            "Building - Outposts - Shipbuilder Unlocked",
+            "Crafting - More Brewable Teas and Coffees",
+            "Crafting - Xeno's Craftable X-Tech",
+            "Gameplay - Chameleon Improved",
+            "Gameplay - Jessamine For All",
+            "Gameplay - Player - Variable Progression Settings",
+            "World Building - Lodge Renovations",
+            "World Building - Mac Tec - Space Station"
+        ],
+        "NoPlugin": [
+            "Patches - CharGenMenu"
+        ],
+        "Notes": [
+            "Quests - New Landmark Books and Quests"
+        ],
+        "NPC": [
+            "Apparel - KZ Bounty Hunter",
+            "Apparel - KZ Constellation",
+            "Apparel - KZ Corsairs",
+            "Apparel - KZ Ecliptic",
+            "Apparel - KZ Mercenary"
+        ],
+        "Purchasable": [
+            "Crafting - Capital Planet Desktop Globes"
+        ],
+        "Replacer": [
+            "Apparel - KZ Bounty Hunter",
+            "Apparel - KZ Constellation",
+            "Apparel - KZ Corsairs",
+            "Apparel - KZ Ecliptic",
+            "Apparel - KZ Mercenary",
+            "Graphics - Beyond the Stars - Realistic Starfield Posters"
+        ],
+        "RTFP": [
+            "YY - Patches - Real Time Form Patcher",
+            "YY - Renaming - Clutter Description Overhaul - CDO (Needs RTFP update)"
+        ],
+        "SBC": [
+            "Building - Ships - Builder Configurator",
+            "Building - Ships - Builder Configurator - Falkland Patch",
+            "Building - Ships - Builder Configurator - Shattered Space Patch"
+        ],
+        "SFSE": [
+            "Building - Outposts - Shipbuilder Unlocked",
+            "Gameplay - Fast Travel To Unknown",
+            "Gameplay - Player - Less Heinous Leveling XP Curve",
+            "Gameplay - Ships - No Reactor Class Requirement",
+            "Patches - Address Library for SFSE Plugins",
+            "Patches - Baka Achievement Enabler",
+            "Patches - CharGenMenu",
+            "Patches - Console Command Runner",
+            "Patches - Console Output To File",
+            "Patches - Starfield Script Extender",
+            "UI - Astral UI - Quicklist Addon",
+            "YY - Patches - Baka Quick Full Saves (Takes too much disk space)",
+            "YY UI - Longer Ship Name (Deprecated in SFSE)"
+        ],
+        "TNSAIO": [
+            "Building - Ships - TN's Mods - All In One",
+            "Building - Ships - TN's Mods - Falkland Systems Patch",
+            "Building - Ships - TN's Mods - Stroud Patch"
+        ],
+        "Vanilla": [
+            "Apparel - Buy Swimsuits",
+            "Apparel - Eit Clothiers Plus (Vanilla body)",
+            "Apparel - Fragile suit",
+            "Apparel - Green Saree",
+            "Apparel - KZ Aggregation of Scraps AIO",
+            "Apparel - KZ Mantis 2.0",
+            "Apparel - KZ Techno-Corporate Repository",
+            "Apparel - Nanosuit - Female (Standalone)",
+            "Apparel - Nanosuit - Female - White Recolor",
+            "Apparel - Ombre Hair Colours",
+            "Apparel - ZoNE79 ClothingPack - Standalone (Vanilla)",
+            "Building - Better Buildable Walls and Doors with Filler Lights",
+            "Building - Better Living - More buildable decorations",
+            "Building - Fish Tank Outpost Decoration",
+            "Building - Functional Decor",
+            "Building - More Buildable Mission Boards",
+            "Building - Outposts - Build Area x2",
+            "Building - Outposts - Place Anywhere",
+            "Building - Ships - Builder Configurator",
+            "Building - Ships - Furnish Your Fleet Furniture",
+            "Building - Ships - Stroud Premium Edition",
+            "Building - Vending Machines",
+            "Crafting - Armor and Clothing Crafting",
+            "Crafting - Capital Planet Desktop Globes",
+            "Crafting - Grogu Plushie",
+            "Crafting - More Brewable Teas and Coffees",
+            "Crafting - Primers And Diodes",
+            "Crafting - Simple Digipick Crafting",
+            "Gameplay - Better Sprint Costs - 75 percent oxygen cost reduction",
+            "Gameplay - Chameleon Improved",
+            "Gameplay - Choose your companion",
+            "Gameplay - Easy Digipick",
+            "Gameplay - Faster Waiting and Sleeping",
+            "Gameplay - Increased Bounties",
+            "Gameplay - Items - Decent Unique Weapons",
+            "Gameplay - Minimum Enemy Level",
+            "Gameplay - More Rewarding Main Quests",
+            "Gameplay - Player - Health Increase After Level 100",
+            "Gameplay - Player - Variable Progression Settings",
+            "Gameplay - Polyamory",
+            "Gameplay - Richer Merchants",
+            "Gameplay - Ships - Immersive Landing Ramps",
+            "Gameplay - Ships - More Immersive Landings And Takeoffs",
+            "Gameplay - Ships - More Ownable Ships",
+            "Gameplay - Ships - Power Allocation Fix",
+            "Gameplay - Ships - Seizure Of Ships",
+            "Gameplay - Ships - Sit to Add Ship to Fleet",
+            "Gameplay - Visible Companion Affinity",
+            "Graphics - Crowd NPC eye Ambient occlusion Fix",
+            "Graphics - Docking Animation Color Correction LUT",
+            "Graphics - Effect Textures Enhanced - EXE",
+            "Graphics - Enhanced Color Grading and Black Levels - SGS's LUTs - Strength 50",
+            "Graphics - Enhanced Female Skin - Starqueen",
+            "Graphics - Female Eyelashes HD",
+            "Graphics - Furniture Redone - 2K",
+            "Graphics - Hadrian Sanon Redone (2K)",
+            "Graphics - Hello Kitty Sanitation Robot",
+            "Graphics - Precious Metal Credsticks",
+            "Graphics - SavrenX - Cave and Ice",
+            "Graphics - SavrenX - Cave Wetness",
+            "Graphics - SavrenX - Crisp Flora",
+            "Graphics - SavrenX - Hair 1K",
+            "Graphics - SavrenX - HD Crowd Optimized",
+            "Graphics - SavrenX - Starfield HD NPC",
+            "Graphics - SavrenX - Stone",
+            "Graphics - Sexy Real Magazines",
+            "Graphics - Show Location Names",
+            "Graphics - Show Star Names",
+            "Graphics - Starfield HD Reworked Project 1.0",
+            "Graphics - TigerMagazinesVol2",
+            "Graphics - Various Crew",
+            "Graphics - Various Crew - Amazon Crew",
+            "NPCs - Better Crowd Citizens",
+            "NPCs - Better NPCs",
+            "Patches - Starfield Community Patch",
+            "Patches - Trackers Alliance Fix",
+            "Quests - New Landmark Books and Quests",
+            "Renaming - Marked Landmark Books",
+            "Renaming - Snow Globes - Eli",
+            "World Building - New Homestead Eternal",
+            "YY - Apparel - Concept Art Sarah Outfit (Check why there is clipping)",
+            "YY - Graphics - HUD - Enhanced Player Boostbar (Does not do much)"
+        ],
+        "Vendor": [
+            "Quests - New Landmark Books and Quests"
+        ],
+        "WaitForUpdate": [
+            "YY - Patches - Real Time Form Patcher"
+        ],
+        "WSEP": [
+            "Skins - Constellation LaserCutter - Textures",
+            "Skins - Constellation LaserCutter Immersive",
+            "Skins - Fallout LaserCutter - Textures",
+            "Skins - Ryujin CombaTech - Textures -",
+            "Skins - Ryujn CombaTech Immersive",
+            "Skins - Wasp Unlocked",
+            "Skins - Weapon Skin Expansion"
+        ]
+    },
+    "mods": {
+        "Apparel - Buy Swimsuits": {
+            "taggedName": "Apparel - Buy Swimsuits [Vanilla]",
+            "officialName": "Buy Swimsuits",
+            "homepage": "https://www.nexusmods.com/starfield/mods/7605/",
+            "category": "Clothing",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Apparel - Eit Clothiers Plus": {
+            "taggedName": "Apparel - Eit Clothiers Plus (Vanilla body) [Vanilla]",
+            "officialName": "Eit Clothiers Plus - Clothes jackets belts gloves glasses necklace",
+            "homepage": "https://www.nexusmods.com/starfield/mods/8473/",
+            "category": "Clothing",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ],
+            "comments": "Vanilla body."
+        },
+        "Apparel - Fragile suit": {
+            "taggedName": "Apparel - Fragile suit [Vanilla]",
+            "officialName": "Fragile suit - Standalone",
+            "homepage": "https://www.nexusmods.com/starfield/mods/12856/",
+            "category": "Clothing",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Apparel - Green Saree": {
+            "taggedName": "Apparel - Green Saree [Vanilla]",
+            "officialName": "Yet More New Sarees",
+            "homepage": "https://www.nexusmods.com/starfield/mods/8681/",
+            "category": "Clothing",
+            "endorsed": "Undecided",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Apparel - KZ Aggregation of Scraps AIO": {
+            "taggedName": "Apparel - KZ Aggregation of Scraps AIO [Vanilla]",
+            "officialName": "KZ Aggregation of Scraps",
+            "homepage": "https://www.nexusmods.com/starfield/mods/11471/",
+            "category": "Clothing",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Apparel - KZ Bounty Hunter": {
+            "taggedName": "Apparel - KZ Bounty Hunter [NPC] [Replacer]",
+            "officialName": "KZ Aggregation of Scraps",
+            "homepage": "https://www.nexusmods.com/starfield/mods/11471/",
+            "category": "Clothing",
+            "endorsed": "Endorsed",
+            "tags": [
+                "NPC",
+                "Replacer"
+            ]
+        },
+        "Apparel - KZ Constellation": {
+            "taggedName": "Apparel - KZ Constellation [NPC] [Replacer]",
+            "officialName": "KZ Aggregation of Scraps",
+            "homepage": "https://www.nexusmods.com/starfield/mods/11471/",
+            "category": "Clothing",
+            "endorsed": "Endorsed",
+            "tags": [
+                "NPC",
+                "Replacer"
+            ]
+        },
+        "Apparel - KZ Corsairs": {
+            "taggedName": "Apparel - KZ Corsairs [NPC] [Replacer]",
+            "officialName": "KZ Aggregation of Scraps",
+            "homepage": "https://www.nexusmods.com/starfield/mods/11471/",
+            "category": "Clothing",
+            "endorsed": "Endorsed",
+            "tags": [
+                "NPC",
+                "Replacer"
+            ]
+        },
+        "Apparel - KZ Ecliptic": {
+            "taggedName": "Apparel - KZ Ecliptic [NPC] [Replacer]",
+            "officialName": "KZ Aggregation of Scraps",
+            "homepage": "https://www.nexusmods.com/starfield/mods/11471/",
+            "category": "Clothing",
+            "endorsed": "Endorsed",
+            "tags": [
+                "NPC",
+                "Replacer"
+            ]
+        },
+        "Apparel - KZ Mantis 2.0": {
+            "taggedName": "Apparel - KZ Mantis 2.0 [Vanilla]",
+            "officialName": "KZ Mantis 2.0",
+            "homepage": "https://www.nexusmods.com/starfield/mods/8814/",
+            "category": "Clothing",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Apparel - KZ Mercenary": {
+            "taggedName": "Apparel - KZ Mercenary [NPC] [Replacer]",
+            "officialName": "KZ Aggregation of Scraps",
+            "homepage": "https://www.nexusmods.com/starfield/mods/11471/",
+            "category": "Clothing",
+            "endorsed": "Endorsed",
+            "tags": [
+                "NPC",
+                "Replacer"
+            ]
+        },
+        "Apparel - KZ Tachyonic Core Arsenal": {
+            "taggedName": "Apparel - KZ Tachyonic Core Arsenal",
+            "officialName": "KZ Tachyonic Core Arsenal",
+            "homepage": "https://www.nexusmods.com/starfield/mods/13032/",
+            "category": "Clothing",
+            "endorsed": "Endorsed",
+            "tags": []
+        },
+        "Apparel - KZ Techno-Corporate Repository": {
+            "taggedName": "Apparel - KZ Techno-Corporate Repository [Vanilla]",
+            "officialName": "KZ Techno-Corporate Repository",
+            "homepage": "https://www.nexusmods.com/starfield/mods/13949/",
+            "category": "Clothing",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Apparel - KZ United Colonies Depository": {
+            "taggedName": "Apparel - KZ United Colonies Depository [NEW]",
+            "officialName": "KZ United Colonies Depository",
+            "homepage": "https://www.nexusmods.com/starfield/mods/16200/",
+            "category": "Unknown",
+            "endorsed": "Undecided",
+            "tags": [
+                "NEW"
+            ]
+        },
+        "Apparel - KZ Venatorial Frontiers Armory": {
+            "taggedName": "Apparel - KZ Venatorial Frontiers Armory [NEW]",
+            "officialName": "KZ Venatorial Frontiers Armory",
+            "homepage": "https://www.nexusmods.com/starfield/mods/15844/",
+            "category": "Clothing",
+            "endorsed": "Undecided",
+            "tags": [
+                "NEW"
+            ]
+        },
+        "Apparel - Nanosuit - Female": {
+            "taggedName": "Apparel - Nanosuit - Female (Standalone) [Vanilla] [ItemCodes]",
+            "officialName": "Female Nanosuit",
+            "homepage": "https://www.nexusmods.com/starfield/mods/7161/",
+            "category": "Clothing",
+            "endorsed": "Undecided",
+            "tags": [
+                "Vanilla",
+                "ItemCodes"
+            ],
+            "comments": "Standalone."
+        },
+        "Apparel - Nanosuit - Female - White Recolor": {
+            "taggedName": "Apparel - Nanosuit - Female - White Recolor [Vanilla]",
+            "officialName": "White female nanosuit",
+            "homepage": "https://www.nexusmods.com/starfield/mods/10129/",
+            "category": "Clothing",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Apparel - Ombre Hair Colours": {
+            "taggedName": "Apparel - Ombre Hair Colours [Vanilla]",
+            "officialName": "More Hair Colors",
+            "homepage": "https://www.nexusmods.com/starfield/mods/8786/",
+            "category": "Clothing",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Apparel - ZoNE79 ClothingPack - Standalone": {
+            "taggedName": "Apparel - ZoNE79 ClothingPack - Standalone (Vanilla) [Vanilla]",
+            "officialName": "ZoNE79 Clothing Pack",
+            "homepage": "https://www.nexusmods.com/starfield/mods/11255/",
+            "category": "Clothing",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ],
+            "comments": "Vanilla."
+        },
+        "Building - Better Buildable Walls and Doors with Filler Lights": {
+            "taggedName": "Building - Better Buildable Walls and Doors with Filler Lights [Vanilla]",
+            "officialName": "Better Buildable Walls and Doors",
+            "homepage": "https://www.nexusmods.com/starfield/mods/11100/",
+            "category": "Settlements",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Building - Better Living - More buildable decorations": {
+            "taggedName": "Building - Better Living - More buildable decorations [Vanilla]",
+            "officialName": "Better Living - Outpost Decor",
+            "homepage": "https://www.nexusmods.com/starfield/mods/10290/",
+            "category": "Settlements",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Building - Fish Tank Outpost Decoration": {
+            "taggedName": "Building - Fish Tank Outpost Decoration [Vanilla]",
+            "officialName": "Hjalmere's Aquariums",
+            "homepage": "https://www.nexusmods.com/starfield/mods/10877/",
+            "category": "Settlements",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Building - Functional Decor": {
+            "taggedName": "Building - Functional Decor [Vanilla] [NEW]",
+            "officialName": "Functional Decor",
+            "homepage": "https://www.nexusmods.com/starfield/mods/10789/",
+            "category": "Settlements",
+            "endorsed": "Undecided",
+            "tags": [
+                "Vanilla",
+                "NEW"
+            ]
+        },
+        "Building - More Buildable Mission Boards": {
+            "taggedName": "Building - More Buildable Mission Boards [Vanilla]",
+            "officialName": "More Buildable Mission Boards",
+            "homepage": "https://www.nexusmods.com/starfield/mods/9634/",
+            "category": "Settlements",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Building - Outposts - Build Area x2": {
+            "taggedName": "Building - Outposts - Build Area x2 [Vanilla]",
+            "officialName": "Increase Outpost Build Area",
+            "homepage": "https://www.nexusmods.com/starfield/mods/15246/",
+            "category": "Settlements",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Building - Outposts - Pegasus Botanics and Utilities": {
+            "taggedName": "Building - Outposts - Pegasus Botanics and Utilities",
+            "officialName": "Pegasus Outpost Botanics and Utilities",
+            "homepage": "https://www.nexusmods.com/starfield/mods/14680/",
+            "category": "Settlements",
+            "endorsed": "Endorsed",
+            "tags": []
+        },
+        "Building - Outposts - Place Anywhere": {
+            "taggedName": "Building - Outposts - Place Anywhere [Console] [Vanilla] [NEW]",
+            "officialName": "Outpost ANYWHERE",
+            "homepage": "https://www.nexusmods.com/starfield/mods/2997/",
+            "category": "Settlements",
+            "endorsed": "Undecided",
+            "tags": [
+                "Console",
+                "Vanilla",
+                "NEW"
+            ]
+        },
+        "Building - Outposts - Shipbuilder Unlocked": {
+            "taggedName": "Building - Outposts - Shipbuilder Unlocked [SFSE] [NEW]",
+            "officialName": "Outpost Shipbuilder Unlocked",
+            "homepage": "https://www.nexusmods.com/starfield/mods/5667/",
+            "category": "Settlements",
+            "endorsed": "Undecided",
+            "tags": [
+                "SFSE",
+                "NEW"
+            ]
+        },
+        "Building - Ships - Builder Configurator": {
+            "taggedName": "Building - Ships - Builder Configurator [SBC] [Vanilla] ",
+            "officialName": "Ship Builder Configurator",
+            "homepage": "https://www.nexusmods.com/starfield/mods/11077/",
+            "category": "Ships",
+            "endorsed": "Endorsed",
+            "tags": [
+                "SBC",
+                "Vanilla"
+            ]
+        },
+        "Building - Ships - Builder Configurator - Falkland Patch": {
+            "taggedName": "Building - Ships - Builder Configurator - Falkland Patch [SBC] ",
+            "officialName": "SBC Extension - Falkland",
+            "homepage": "https://www.nexusmods.com/starfield/mods/11077/",
+            "category": "Ships",
+            "endorsed": "Endorsed",
+            "tags": [
+                "SBC"
+            ]
+        },
+        "Building - Ships - Builder Configurator - Shattered Space Patch": {
+            "taggedName": "Building - Ships - Builder Configurator - Shattered Space Patch [SBC] ",
+            "officialName": "SBC Extension - Shattered Space",
+            "homepage": "https://www.nexusmods.com/starfield/mods/11077/",
+            "category": "Ships",
+            "endorsed": "Endorsed",
+            "tags": [
+                "SBC"
+            ]
+        },
+        "Building - Ships - Furnish Your Fleet Furniture": {
+            "taggedName": "Building - Ships - Furnish Your Fleet Furniture [Vanilla]",
+            "officialName": "Furnish Your Fleet",
+            "homepage": "https://www.nexusmods.com/starfield/mods/12202/",
+            "category": "Ships",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Building - Ships - Stroud Premium Edition": {
+            "taggedName": "Building - Ships - Stroud Premium Edition [Vanilla]",
+            "officialName": "Stroud Premium Edition",
+            "homepage": "https://www.nexusmods.com/starfield/mods/12330/",
+            "category": "Ships",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Building - Ships - TN's Mods - All In One": {
+            "taggedName": "Building - Ships - TN's Mods - All In One [TNSAIO] ",
+            "officialName": "TN's Ship Modifications All in One",
+            "homepage": "https://www.nexusmods.com/starfield/mods/6376/",
+            "category": "Ships",
+            "endorsed": "Endorsed",
+            "tags": [
+                "TNSAIO"
+            ]
+        },
+        "Building - Ships - TN's Mods - Falkland Systems Patch": {
+            "taggedName": "Building - Ships - TN's Mods - Falkland Systems Patch [TNSAIO] ",
+            "officialName": "Falkland Systems Patch",
+            "homepage": "https://www.nexusmods.com/starfield/mods/6376/",
+            "category": "Ships",
+            "endorsed": "Endorsed",
+            "tags": [
+                "TNSAIO"
+            ]
+        },
+        "Building - Ships - TN's Mods - Stroud Patch": {
+            "taggedName": "Building - Ships - TN's Mods - Stroud Patch [TNSAIO] ",
+            "officialName": "Patch - SPE x TN's All In One",
+            "homepage": "https://www.nexusmods.com/starfield/mods/14610/",
+            "category": "Ships",
+            "endorsed": "Endorsed",
+            "tags": [
+                "TNSAIO"
+            ]
+        },
+        "Building - Showers": {
+            "taggedName": "Building - Showers",
+            "officialName": "Outpost Showers",
+            "homepage": "https://www.nexusmods.com/starfield/mods/8140/",
+            "category": "Settlements",
+            "endorsed": "Endorsed",
+            "tags": []
+        },
+        "Building - Vending Machines": {
+            "taggedName": "Building - Vending Machines [Vanilla]",
+            "officialName": "Outpost Vending Machines",
+            "homepage": "https://www.nexusmods.com/starfield/mods/7872/",
+            "category": "Settlements",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Crafting - Armor and Clothing Crafting": {
+            "taggedName": "Crafting - Armor and Clothing Crafting [Vanilla]",
+            "officialName": "Starfield Extended - Armor and Clothing Crafting",
+            "homepage": "https://www.nexusmods.com/starfield/mods/5657/",
+            "category": "Items",
+            "endorsed": "Undecided",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Crafting - Capital Planet Desktop Globes": {
+            "taggedName": "Crafting - Capital Planet Desktop Globes [Purchasable] [Vanilla]",
+            "officialName": "Capital Planet Desktop Globes",
+            "homepage": "https://www.nexusmods.com/starfield/mods/10134/",
+            "category": "Items",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Purchasable",
+                "Vanilla"
+            ]
+        },
+        "Crafting - Galactic Junk Recycler": {
+            "taggedName": "Crafting - Galactic Junk Recycler (Creation variant does not work)",
+            "officialName": "Galactic Junk Recycler",
+            "homepage": "https://www.nexusmods.com/starfield/mods/11101/",
+            "category": "Items",
+            "endorsed": "Endorsed",
+            "tags": [],
+            "comments": "Creation variant does not work."
+        },
+        "Crafting - Grogu Plushie": {
+            "taggedName": "Crafting - Grogu Plushie [Vanilla] [ItemCodes]",
+            "officialName": "Grogu Plushie Remade",
+            "homepage": "https://www.nexusmods.com/starfield/mods/10031/",
+            "category": "Items",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla",
+                "ItemCodes"
+            ]
+        },
+        "Crafting - More Brewable Teas and Coffees": {
+            "taggedName": "Crafting - More Brewable Teas and Coffees [Vanilla] [NEW]",
+            "officialName": "More Brewable Teas and Coffees",
+            "homepage": "https://www.nexusmods.com/starfield/mods/11565/",
+            "category": "Items",
+            "endorsed": "Undecided",
+            "tags": [
+                "Vanilla",
+                "NEW"
+            ]
+        },
+        "Crafting - Primers And Diodes": {
+            "taggedName": "Crafting - Primers And Diodes [Vanilla]",
+            "officialName": "Craftable Primers And Diodes",
+            "homepage": "https://www.nexusmods.com/starfield/mods/13221/",
+            "category": "Items",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Crafting - Simple Digipick Crafting": {
+            "taggedName": "Crafting - Simple Digipick Crafting [Vanilla]",
+            "officialName": "Simple Digipick Crafting",
+            "homepage": "https://www.nexusmods.com/starfield/mods/13787/",
+            "category": "Items",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Crafting - Xeno's Craftable X-Tech": {
+            "taggedName": "Crafting - Xeno's Craftable X-Tech [NEW]",
+            "officialName": "Xeno's Craftable X-Tech",
+            "homepage": "https://www.nexusmods.com/starfield/mods/16360/",
+            "category": "Unknown",
+            "endorsed": "Undecided",
+            "tags": [
+                "NEW"
+            ]
+        },
+        "Gameplay - Better Sprint Costs - 75 percent oxygen cost reduction": {
+            "taggedName": "Gameplay - Better Sprint Costs - 75 percent oxygen cost reduction [BAT] [Vanilla]",
+            "officialName": "Better Sprint Costs",
+            "homepage": "https://www.nexusmods.com/starfield/mods/1234/",
+            "category": "Gameplay",
+            "endorsed": "Endorsed",
+            "tags": [
+                "BAT",
+                "Vanilla"
+            ]
+        },
+        "Gameplay - Chameleon Improved": {
+            "taggedName": "Gameplay - Chameleon Improved [Vanilla] [NEW]",
+            "officialName": "Chameleon Improved - CI",
+            "homepage": "https://www.nexusmods.com/starfield/mods/5907/",
+            "category": "Perks and Skills",
+            "endorsed": "Undecided",
+            "tags": [
+                "Vanilla",
+                "NEW"
+            ]
+        },
+        "Gameplay - Choose your companion": {
+            "taggedName": "Gameplay - Choose your companion [Vanilla]",
+            "officialName": "High Price to Pay - Choose your companion",
+            "homepage": "https://www.nexusmods.com/starfield/mods/7870/",
+            "category": "Gameplay",
+            "endorsed": "Undecided",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Gameplay - Easy Digipick": {
+            "taggedName": "Gameplay - Easy Digipick [Vanilla] [Core2]",
+            "officialName": "Easy Digipick",
+            "homepage": "https://www.nexusmods.com/starfield/mods/451/",
+            "category": "Gameplay",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla",
+                "Core2"
+            ]
+        },
+        "Gameplay - Faster Waiting and Sleeping": {
+            "taggedName": "Gameplay - Faster Waiting and Sleeping [Vanilla]",
+            "officialName": "QoL Faster Waiting and Sleeping",
+            "homepage": "https://www.nexusmods.com/starfield/mods/9664/",
+            "category": "Gameplay",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Gameplay - Fast Travel To Unknown": {
+            "taggedName": "Gameplay - Fast Travel To Unknown [SFSE] [Core]",
+            "officialName": "Fast Travel To Unknown",
+            "homepage": "https://www.nexusmods.com/starfield/mods/6663/",
+            "category": "Gameplay",
+            "endorsed": "Endorsed",
+            "tags": [
+                "SFSE",
+                "Core"
+            ]
+        },
+        "Gameplay - Increased Bounties": {
+            "taggedName": "Gameplay - Increased Bounties [Vanilla]",
+            "officialName": "More lore accurate bounties",
+            "homepage": "https://www.nexusmods.com/starfield/mods/9641/",
+            "category": "Gameplay",
+            "endorsed": "Undecided",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Gameplay - Items - Decent Unique Weapons": {
+            "taggedName": "Gameplay - Items - Decent Unique Weapons [Vanilla]",
+            "officialName": "Decent Unique Weapons",
+            "homepage": "https://www.nexusmods.com/starfield/mods/16294/",
+            "category": "Unknown",
+            "endorsed": "Undecided",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Gameplay - Jessamine For All": {
+            "taggedName": "Gameplay - Jessamine For All [Companions] [NEW]",
+            "officialName": "Jessamine For All",
+            "homepage": "https://www.nexusmods.com/starfield/mods/12566/",
+            "category": "Companions",
+            "endorsed": "Undecided",
+            "tags": [
+                "Companions",
+                "NEW"
+            ]
+        },
+        "Gameplay - Minimum Enemy Level": {
+            "taggedName": "Gameplay - Minimum Enemy Level [Vanilla]",
+            "officialName": "Minimum Enemy Level",
+            "homepage": "https://www.nexusmods.com/starfield/mods/9477/",
+            "category": "Gameplay",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Gameplay - More Rewarding Main Quests": {
+            "taggedName": "Gameplay - More Rewarding Main Quests [Vanilla]",
+            "officialName": "More Rewarding Main Quests",
+            "homepage": "https://www.nexusmods.com/starfield/mods/7880/",
+            "category": "Gameplay",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Gameplay - Perk Up - Richer Galaxy": {
+            "taggedName": "Gameplay - Perk Up - Richer Galaxy [INI]",
+            "officialName": "Perk Up - Richer Galaxy",
+            "homepage": "https://www.nexusmods.com/starfield/mods/1833/",
+            "category": "Gameplay",
+            "endorsed": "Undecided",
+            "tags": [
+                "INI"
+            ]
+        },
+        "Gameplay - Player - Health Increase After Level 100": {
+            "taggedName": "Gameplay - Player - Health Increase After Level 100 [Vanilla]",
+            "officialName": "Gain Health After Level 100",
+            "homepage": "https://www.nexusmods.com/starfield/mods/7375/",
+            "category": "Gameplay",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Gameplay - Player - Less Heinous Leveling XP Curve": {
+            "taggedName": "Gameplay - Player - Less Heinous Leveling XP Curve [SFSE] [Core2]",
+            "officialName": "Less Heinous Leveling XP Curve",
+            "homepage": "https://www.nexusmods.com/starfield/mods/2210/",
+            "category": "Gameplay",
+            "endorsed": "Endorsed",
+            "tags": [
+                "SFSE",
+                "Core2"
+            ]
+        },
+        "Gameplay - Player - Variable Progression Settings": {
+            "taggedName": "Gameplay - Player - Variable Progression Settings [NEW] [Vanilla] [Core2]",
+            "officialName": "VariableProgressionSettings V1.5",
+            "homepage": "https://www.nexusmods.com/starfield/mods/16279/",
+            "category": "Unknown",
+            "endorsed": "Undecided",
+            "tags": [
+                "NEW",
+                "Vanilla",
+                "Core2"
+            ]
+        },
+        "Gameplay - Polyamory": {
+            "taggedName": "Gameplay - Polyamory [Vanilla]",
+            "officialName": "Polyamory - Remove single romance limit",
+            "homepage": "https://www.nexusmods.com/starfield/mods/10687/",
+            "category": "Gameplay",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Gameplay - Richer Merchants": {
+            "taggedName": "Gameplay - Richer Merchants [Installer] [Vanilla]",
+            "officialName": "Richer Merchants",
+            "homepage": "https://www.nexusmods.com/starfield/mods/1143/",
+            "category": "Gameplay",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Installer",
+                "Vanilla"
+            ]
+        },
+        "Gameplay - Road To The Stars ": {
+            "taggedName": "Gameplay - Road To The Stars ",
+            "officialName": "Starfield Road To The Stars - 0.3.03",
+            "homepage": "https://www.nexusmods.com/starfield/mods/11518/",
+            "category": "Gameplay",
+            "endorsed": "Undecided",
+            "tags": []
+        },
+        "Gameplay - Ships - Immersive Landing Ramps": {
+            "taggedName": "Gameplay - Ships - Immersive Landing Ramps [Vanilla]",
+            "officialName": "Immersive Landing Ramps",
+            "homepage": "https://www.nexusmods.com/starfield/mods/8093/",
+            "category": "Ships",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Gameplay - Ships - Landing Bay Cargo Access": {
+            "taggedName": "Gameplay - Ships - Landing Bay Cargo Access",
+            "officialName": "Landing Bay Cargo Access",
+            "homepage": "https://www.nexusmods.com/starfield/mods/11972/",
+            "category": "Ships",
+            "endorsed": "Endorsed",
+            "tags": []
+        },
+        "Gameplay - Ships - More Immersive Landings And Takeoffs": {
+            "taggedName": "Gameplay - Ships - More Immersive Landings And Takeoffs [Installer] [Vanilla]",
+            "officialName": "More Immersive Landings And Takeoffs",
+            "homepage": "https://www.nexusmods.com/starfield/mods/2835/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Installer",
+                "Vanilla"
+            ]
+        },
+        "Gameplay - Ships - More Ownable Ships": {
+            "taggedName": "Gameplay - Ships - More Ownable Ships [Vanilla]",
+            "officialName": "More Ownable Ships",
+            "homepage": "https://www.nexusmods.com/starfield/mods/791/",
+            "category": "Gameplay",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Gameplay - Ships - No Reactor Class Requirement": {
+            "taggedName": "Gameplay - Ships - No Reactor Class Requirement [SFSE] [Core2]",
+            "officialName": "Reactor-Class-Mod-SFSE",
+            "homepage": "https://www.nexusmods.com/starfield/mods/1482/",
+            "category": "Gameplay",
+            "endorsed": "Endorsed",
+            "tags": [
+                "SFSE",
+                "Core2"
+            ]
+        },
+        "Gameplay - Ships - Power Allocation Fix": {
+            "taggedName": "Gameplay - Ships - Power Allocation Fix [Vanilla]",
+            "officialName": "Ship Power Allocation Fix",
+            "homepage": "https://www.nexusmods.com/starfield/mods/6707/",
+            "category": "Gameplay",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Gameplay - Ships - Seizure Of Ships": {
+            "taggedName": "Gameplay - Ships - Seizure Of Ships [Vanilla]",
+            "officialName": "Seizure Of Ships - Take Over Restricted Ships",
+            "homepage": "https://www.nexusmods.com/starfield/mods/5212/",
+            "category": "Gameplay",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Gameplay - Ships - Sit to Add Ship to Fleet": {
+            "taggedName": "Gameplay - Ships - Sit to Add Ship to Fleet [Vanilla]",
+            "officialName": "Sit to Add Ship to Fleet",
+            "homepage": "https://www.nexusmods.com/starfield/mods/6493/",
+            "category": "Gameplay",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Gameplay - Smarter Spacesuit Auto-Hide": {
+            "taggedName": "Gameplay - Smarter Spacesuit Auto-Hide",
+            "officialName": "Smarter Spacesuit Auto-Hide",
+            "homepage": "https://www.nexusmods.com/starfield/mods/8423/",
+            "category": "Gameplay",
+            "endorsed": "Undecided",
+            "tags": []
+        },
+        "Gameplay - Visible Companion Affinity": {
+            "taggedName": "Gameplay - Visible Companion Affinity [Vanilla] ",
+            "officialName": "Visible Companion Affinity",
+            "homepage": "https://www.nexusmods.com/starfield/mods/7028/",
+            "category": "Companions",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - Beyond the Stars - Realistic Starfield Posters": {
+            "taggedName": "Graphics - Beyond the Stars - Realistic Starfield Posters [Replacer]",
+            "officialName": "Beyond the Stars - Realistic Starfield Poster",
+            "homepage": "https://www.nexusmods.com/starfield/mods/14863/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Replacer"
+            ]
+        },
+        "Graphics - Crowd NPC eye Ambient occlusion Fix": {
+            "taggedName": "Graphics - Crowd NPC eye Ambient occlusion Fix [Vanilla]",
+            "officialName": "Crowd NPC eye Ambient occlusion Fix",
+            "homepage": "https://www.nexusmods.com/starfield/mods/2718/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - Docking Animation Color Correction LUT": {
+            "taggedName": "Graphics - Docking Animation Color Correction LUT [Vanilla]",
+            "officialName": "DragonFixes - Docking Animation Color Correction",
+            "homepage": "https://www.nexusmods.com/starfield/mods/9720/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - Effect Textures Enhanced - EXE": {
+            "taggedName": "Graphics - Effect Textures Enhanced - EXE [Vanilla]",
+            "officialName": "EXE - Effect Textures Enhanced",
+            "homepage": "https://www.nexusmods.com/starfield/mods/340/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - Enhanced Color Grading and Black Levels - SGS's LUTs - Strength 50": {
+            "taggedName": "Graphics - Enhanced Color Grading and Black Levels - SGS's LUTs - Strength 50 [Vanilla]",
+            "officialName": "SGS's LUTs - Enhanced Color Grading and Black Levels",
+            "homepage": "https://www.nexusmods.com/starfield/mods/595/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - Enhanced Female Skin - Starqueen": {
+            "taggedName": "Graphics - Enhanced Female Skin - Starqueen [Vanilla] [Installer] [Body]",
+            "officialName": "STARQUEEN - Starfield Female Skin Textures",
+            "homepage": "https://www.nexusmods.com/starfield/mods/6293/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla",
+                "Installer",
+                "Body"
+            ]
+        },
+        "Graphics - Female Eyelashes HD": {
+            "taggedName": "Graphics - Female Eyelashes HD [Vanilla] [Body]",
+            "officialName": "Female Eyelashes HD",
+            "homepage": "https://www.nexusmods.com/starfield/mods/9487/",
+            "category": "Visuals",
+            "endorsed": "Undecided",
+            "tags": [
+                "Vanilla",
+                "Body"
+            ]
+        },
+        "Graphics - Furniture Redone - 2K": {
+            "taggedName": "Graphics - Furniture Redone - 2K [Vanilla]",
+            "officialName": "Furniture Redone - MonstrrMagic Texture Series",
+            "homepage": "https://www.nexusmods.com/starfield/mods/7423/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - Hadrian Sanon Redone": {
+            "taggedName": "Graphics - Hadrian Sanon Redone (2K) [Vanilla] ",
+            "officialName": "Hadrian Sanon Redone - MonstrrMagic Texture Series",
+            "homepage": "https://www.nexusmods.com/starfield/mods/7537/",
+            "category": "Characters",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ],
+            "comments": "2K."
+        },
+        "Graphics - Hello Kitty Sanitation Robot": {
+            "taggedName": "Graphics - Hello Kitty Sanitation Robot [Vanilla]",
+            "officialName": "Hello Kitty Sanitation Bot",
+            "homepage": "https://www.nexusmods.com/starfield/mods/10458/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - HUD - Show Power Name": {
+            "taggedName": "Graphics - HUD - Show Power Name",
+            "officialName": "Show Power Name on HUD",
+            "homepage": "https://www.nexusmods.com/starfield/mods/8150/",
+            "category": "User Interface",
+            "endorsed": "Endorsed",
+            "tags": []
+        },
+        "Graphics - Precious Metal Credsticks": {
+            "taggedName": "Graphics - Precious Metal Credsticks [Vanilla]",
+            "officialName": "Precious Metal Credsticks",
+            "homepage": "https://www.nexusmods.com/starfield/mods/11493/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - SavrenX - Cave and Ice": {
+            "taggedName": "Graphics - SavrenX - Cave and Ice [Vanilla]",
+            "officialName": "SavrenX Cave",
+            "homepage": "https://www.nexusmods.com/starfield/mods/3814/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - SavrenX - Cave Wetness": {
+            "taggedName": "Graphics - SavrenX - Cave Wetness [Vanilla]",
+            "officialName": "SavrenX Cave",
+            "homepage": "https://www.nexusmods.com/starfield/mods/3814/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - SavrenX - Crisp Flora": {
+            "taggedName": "Graphics - SavrenX - Crisp Flora  [Vanilla]",
+            "officialName": "SavrenX Crisp Flora V2.1",
+            "homepage": "https://www.nexusmods.com/starfield/mods/3592/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - SavrenX - Hair 1K": {
+            "taggedName": "Graphics - SavrenX - Hair 1K  [Vanilla]",
+            "officialName": "SavrenX Hair",
+            "homepage": "https://www.nexusmods.com/starfield/mods/3890/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - SavrenX - HD Crowd Optimized": {
+            "taggedName": "Graphics - SavrenX - HD Crowd Optimized  [Vanilla]",
+            "officialName": "SavrenX HD Crowd Optimized V2",
+            "homepage": "https://www.nexusmods.com/starfield/mods/3391/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - SavrenX - Starfield HD NPC": {
+            "taggedName": "Graphics - SavrenX - Starfield HD NPC  [Vanilla]",
+            "officialName": "SavrenX HD NPC Optimized",
+            "homepage": "https://www.nexusmods.com/starfield/mods/3295/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - SavrenX - Stone": {
+            "taggedName": "Graphics - SavrenX - Stone [Vanilla]",
+            "officialName": "SavrenX Stone",
+            "homepage": "https://www.nexusmods.com/starfield/mods/3741/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - Sexy Real Magazines": {
+            "taggedName": "Graphics - Sexy Real Magazines [Vanilla]",
+            "officialName": "Sexy Real Magazines",
+            "homepage": "https://www.nexusmods.com/starfield/mods/8100/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - Show Location Names": {
+            "taggedName": "Graphics - Show Location Names [Vanilla]",
+            "officialName": "Show Location Names",
+            "homepage": "https://www.nexusmods.com/starfield/mods/8577/",
+            "category": "User Interface",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - Show Star Names": {
+            "taggedName": "Graphics - Show Star Names [Vanilla] [Installer]",
+            "officialName": "Show Star Names",
+            "homepage": "https://www.nexusmods.com/starfield/mods/5188/",
+            "category": "User Interface",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla",
+                "Installer"
+            ]
+        },
+        "Graphics - Starfield HD Reworked Project 1.0": {
+            "taggedName": "Graphics - Starfield HD Reworked Project 1.0 [Vanilla]",
+            "officialName": "Starfield HD Reworked Project",
+            "homepage": "https://www.nexusmods.com/starfield/mods/3486/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - TigerMagazinesVol2": {
+            "taggedName": "Graphics - TigerMagazinesVol2  [Vanilla]",
+            "officialName": "Tiger's Magazines Volume 2",
+            "homepage": "https://www.nexusmods.com/starfield/mods/9527/",
+            "category": "Visuals",
+            "endorsed": "Undecided",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - Unlockable Max Rank Skill Posters ": {
+            "taggedName": "Graphics - Unlockable Max Rank Skill Posters ",
+            "officialName": "Unlockable Max Rank Skill Posters",
+            "homepage": "https://www.nexusmods.com/starfield/mods/15285/",
+            "category": "Settlements",
+            "endorsed": "Endorsed",
+            "tags": []
+        },
+        "Graphics - Various Crew": {
+            "taggedName": "Graphics - Various Crew  [Vanilla]",
+            "officialName": "Various Crew",
+            "homepage": "https://www.nexusmods.com/starfield/mods/9528/",
+            "category": "Characters",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Graphics - Various Crew - Amazon Crew": {
+            "taggedName": "Graphics - Various Crew - Amazon Crew  [Vanilla]",
+            "officialName": "Various Crew",
+            "homepage": "https://www.nexusmods.com/starfield/mods/9528/",
+            "category": "Characters",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "NPCs - Better Crowd Citizens": {
+            "taggedName": "NPCs - Better Crowd Citizens [Vanilla]",
+            "officialName": "Better Crowd Citizens",
+            "homepage": "https://www.nexusmods.com/starfield/mods/6218/",
+            "category": "Characters",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "NPCs - Better NPCs": {
+            "taggedName": "NPCs - Better NPCs [Vanilla] ",
+            "officialName": "Better NPCs",
+            "homepage": "https://www.nexusmods.com/starfield/mods/5622/",
+            "category": "Gameplay",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Patches - Address Library for SFSE Plugins": {
+            "taggedName": "Patches - Address Library for SFSE Plugins [SFSE] [Core]",
+            "officialName": "All in one - v21 (1.16.242.0) SFSE Address Library",
+            "homepage": "https://www.nexusmods.com/starfield/mods/3256/",
+            "category": "Modders Resources",
+            "endorsed": "Endorsed",
+            "tags": [
+                "SFSE",
+                "Core"
+            ]
+        },
+        "Patches - Baka Achievement Enabler": {
+            "taggedName": "Patches - Baka Achievement Enabler [SFSE]",
+            "officialName": "Baka Achievement Enabler",
+            "homepage": "https://www.nexusmods.com/starfield/mods/658/",
+            "category": "Utilities",
+            "endorsed": "Endorsed",
+            "tags": [
+                "SFSE"
+            ]
+        },
+        "Patches - CharGenMenu": {
+            "taggedName": "Patches - CharGenMenu [SFSE] [Core2] [NoPlugin]",
+            "officialName": "CharGen v1-1-0-21",
+            "homepage": "https://www.nexusmods.com/starfield/mods/6850/",
+            "category": "Utilities",
+            "endorsed": "Undecided",
+            "tags": [
+                "SFSE",
+                "Core2",
+                "NoPlugin"
+            ]
+        },
+        "Patches - ClickLight - Highlight Objects Clicked in Console": {
+            "taggedName": "Patches - ClickLight - Highlight Objects Clicked in Console [CCR] ",
+            "officialName": "ClickLight - Highlight Objects Clicked in Console",
+            "homepage": "https://www.nexusmods.com/starfield/mods/6040/",
+            "category": "Utilities",
+            "endorsed": "Endorsed",
+            "tags": [
+                "CCR"
+            ]
+        },
+        "Patches - Console Command Runner": {
+            "taggedName": "Patches - Console Command Runner [CCR] [SFSE] [AddressLibrary] [Core2]",
+            "officialName": "Console Command Runner",
+            "homepage": "https://www.nexusmods.com/starfield/mods/7318/",
+            "category": "Modders Resources",
+            "endorsed": "Endorsed",
+            "tags": [
+                "CCR",
+                "SFSE",
+                "AddressLibrary",
+                "Core2"
+            ]
+        },
+        "Patches - Console Output To File": {
+            "taggedName": "Patches - Console Output To File [SFSE]",
+            "officialName": "sfse_plugin_console-1.20",
+            "homepage": "https://www.nexusmods.com/starfield/mods/3142/",
+            "category": "Utilities",
+            "endorsed": "Endorsed",
+            "tags": [
+                "SFSE"
+            ]
+        },
+        "Patches - Galactic Mesh Fixes ": {
+            "taggedName": "Patches - Galactic Mesh Fixes ",
+            "officialName": "Galactic Mesh Fixes",
+            "homepage": "https://www.nexusmods.com/starfield/mods/13258/",
+            "category": "Visuals",
+            "endorsed": "Endorsed",
+            "tags": []
+        },
+        "Patches - Starfield Community Patch": {
+            "taggedName": "Patches - Starfield Community Patch [Vanilla]",
+            "officialName": "Starfield Community Patch (SFCP)",
+            "homepage": "https://www.nexusmods.com/starfield/mods/1/",
+            "category": "Utilities",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Patches - Starfield Script Extender": {
+            "taggedName": "Patches - Starfield Script Extender [SFSE] [Core]",
+            "officialName": "SFSE",
+            "homepage": "https://www.nexusmods.com/starfield/mods/106/",
+            "category": "Utilities",
+            "endorsed": "Endorsed",
+            "tags": [
+                "SFSE",
+                "Core"
+            ]
+        },
+        "Patches - Trackers Alliance Fix": {
+            "taggedName": "Patches - Trackers Alliance Fix  [Vanilla]",
+            "officialName": "Trackers Alliance Board Fix",
+            "homepage": "https://www.nexusmods.com/starfield/mods/9620/",
+            "category": "Utilities",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Patches - Unlimited Mannequins": {
+            "taggedName": "Patches - Unlimited Mannequins",
+            "officialName": "Unlimited Mannequins",
+            "homepage": "https://www.nexusmods.com/starfield/mods/6291/",
+            "category": "Settlements",
+            "endorsed": "Endorsed",
+            "tags": []
+        },
+        "Quests - New Landmark Books and Quests": {
+            "taggedName": "Quests - New Landmark Books and Quests [Vanilla] [Vendor] [Notes]",
+            "officialName": "New Landmark Quests - Cut Content Restored",
+            "homepage": "https://www.nexusmods.com/starfield/mods/5824/",
+            "category": "Miscellaneous",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla",
+                "Vendor",
+                "Notes"
+            ]
+        },
+        "Renaming - Marked Landmark Books": {
+            "taggedName": "Renaming - Marked Landmark Books [Vanilla] [Books]",
+            "officialName": "Marked Landmark Books",
+            "homepage": "https://www.nexusmods.com/starfield/mods/7936/",
+            "category": "Items",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla",
+                "Books"
+            ]
+        },
+        "Renaming - Snow Globes - Eli": {
+            "taggedName": "Renaming - Snow Globes - Eli [Vanilla]",
+            "officialName": "Eli's Renamed Snow Globes - Better Sorting",
+            "homepage": "https://www.nexusmods.com/starfield/mods/9884/",
+            "category": "User Interface",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "Ships - Signs ": {
+            "taggedName": "Ships - Signs ",
+            "officialName": "Outpost Ship Signs",
+            "homepage": "https://www.nexusmods.com/starfield/mods/7871/",
+            "category": "Settlements",
+            "endorsed": "Undecided",
+            "tags": []
+        },
+        "Skins - Constellation LaserCutter - Textures": {
+            "taggedName": "Skins - Constellation LaserCutter - Textures [WSEP]",
+            "officialName": "Constellation Laser Cutter - Texture Archive  (WSEP)",
+            "homepage": "https://www.nexusmods.com/starfield/mods/6263/",
+            "category": "Weapons",
+            "endorsed": "Undecided",
+            "tags": [
+                "WSEP"
+            ]
+        },
+        "Skins - Constellation LaserCutter Immersive": {
+            "taggedName": "Skins - Constellation LaserCutter Immersive [WSEP]",
+            "officialName": "Weapon Skin Expansion Project (WSEP) - Constellation Laser Cutters",
+            "homepage": "https://www.nexusmods.com/starfield/mods/9760/",
+            "category": "Weapons",
+            "endorsed": "Undecided",
+            "tags": [
+                "WSEP"
+            ]
+        },
+        "Skins - Fallout LaserCutter - Textures": {
+            "taggedName": "Skins - Fallout LaserCutter - Textures [WSEP]",
+            "officialName": "Fallout Laser Cutter - Texture Archive (WSEP)",
+            "homepage": "https://www.nexusmods.com/starfield/mods/9768/",
+            "category": "Weapons",
+            "endorsed": "Undecided",
+            "tags": [
+                "WSEP"
+            ]
+        },
+        "Skins - Ryujin CombaTech - Textures -": {
+            "taggedName": "Skins - Ryujin CombaTech - Textures - [WSEP]",
+            "officialName": "Ryujin x CombaTech",
+            "homepage": "https://www.nexusmods.com/starfield/mods/920/",
+            "category": "Weapons",
+            "endorsed": "Undecided",
+            "tags": [
+                "WSEP"
+            ]
+        },
+        "Skins - Ryujn CombaTech Immersive": {
+            "taggedName": "Skins - Ryujn CombaTech Immersive [WSEP]",
+            "officialName": "Weapon Skin Expansion Project (WSEP) - Ryujin",
+            "homepage": "https://www.nexusmods.com/starfield/mods/9570/",
+            "category": "Weapons",
+            "endorsed": "Undecided",
+            "tags": [
+                "WSEP"
+            ]
+        },
+        "Skins - Wasp Unlocked": {
+            "taggedName": "Skins - Wasp Unlocked [WSEP]",
+            "officialName": "Weapon Skin Expansion Project (WSEP) - Wasp",
+            "homepage": "https://www.nexusmods.com/starfield/mods/9801/",
+            "category": "Weapons",
+            "endorsed": "Undecided",
+            "tags": [
+                "WSEP"
+            ]
+        },
+        "Skins - Weapon Skin Expansion": {
+            "taggedName": "Skins - Weapon Skin Expansion [WSEP]",
+            "officialName": "Weapon Skin Expansion Project (WSEP) - Fallout Laser Cutters",
+            "homepage": "https://www.nexusmods.com/starfield/mods/9764/",
+            "category": "Weapons",
+            "endorsed": "Undecided",
+            "tags": [
+                "WSEP"
+            ]
+        },
+        "Starfield Load Order Keeper - SLOK Portable": {
+            "taggedName": "Starfield Load Order Keeper - SLOK Portable",
+            "officialName": "SLOK Portable",
+            "homepage": "https://www.nexusmods.com/starfield/mods/15786/",
+            "category": "Utilities",
+            "endorsed": "Undecided",
+            "tags": []
+        },
+        "UI - Astral UI ": {
+            "taggedName": "UI - Astral UI ",
+            "officialName": "Astral UI V1.8.0",
+            "homepage": "https://www.nexusmods.com/starfield/mods/16405/",
+            "category": "Unknown",
+            "endorsed": "Undecided",
+            "tags": []
+        },
+        "UI - Astral UI - Quicklist Addon": {
+            "taggedName": "UI - Astral UI - Quicklist Addon [SFSE]",
+            "officialName": "Astral_UI_Quicklist_v1.8.0",
+            "homepage": "https://www.nexusmods.com/starfield/mods/16717/",
+            "category": "Unknown",
+            "endorsed": "Undecided",
+            "tags": [
+                "SFSE"
+            ]
+        },
+        "UI - Better Ship Part Flips ": {
+            "taggedName": "UI - Better Ship Part Flips ",
+            "officialName": "Better Ship Part Flips",
+            "homepage": "https://www.nexusmods.com/starfield/mods/5953/",
+            "category": "Ships",
+            "endorsed": "Undecided",
+            "tags": []
+        },
+        "UI - Better Ship Part Snaps": {
+            "taggedName": "UI - Better Ship Part Snaps",
+            "officialName": "Better Ship Part Snaps",
+            "homepage": "https://www.nexusmods.com/starfield/mods/5698/",
+            "category": "Ships",
+            "endorsed": "Endorsed",
+            "tags": []
+        },
+        "UI - Day Length Messages": {
+            "taggedName": "UI - Day Length Messages",
+            "officialName": "DayLengthMessage 2 0 4",
+            "homepage": "https://www.nexusmods.com/starfield/mods/15286/",
+            "category": "User Interface",
+            "endorsed": "Endorsed",
+            "tags": []
+        },
+        "UI - Ship Builder Categories": {
+            "taggedName": "UI - Ship Builder Categories",
+            "officialName": "Ship Builder Categories",
+            "homepage": "https://www.nexusmods.com/starfield/mods/7310/",
+            "category": "Ships",
+            "endorsed": "Endorsed",
+            "tags": []
+        },
+        "World Building - Gagarin - New Dawn": {
+            "taggedName": "World Building - Gagarin - New Dawn",
+            "officialName": "Gagarin - New Dawn",
+            "homepage": "https://www.nexusmods.com/starfield/mods/14694/",
+            "category": "Environment",
+            "endorsed": "Undecided",
+            "tags": []
+        },
+        "World Building - Heart of Cydonia": {
+            "taggedName": "World Building - Heart of Cydonia",
+            "officialName": "Heart of Cydonia",
+            "homepage": "https://www.nexusmods.com/starfield/mods/14351/",
+            "category": "Environment",
+            "endorsed": "Endorsed",
+            "tags": []
+        },
+        "World Building - Lodge Renovations": {
+            "taggedName": "World Building - Lodge Renovations [NEW]",
+            "officialName": "Lodge Renovations",
+            "homepage": "https://www.nexusmods.com/starfield/mods/15797/",
+            "category": "Miscellaneous",
+            "endorsed": "Undecided",
+            "tags": [
+                "NEW"
+            ]
+        },
+        "World Building - Mac Tec - Space Station": {
+            "taggedName": "World Building - Mac Tec - Space Station [NEW]",
+            "officialName": "Mac Tec - Audio - Electronic",
+            "homepage": "https://www.nexusmods.com/starfield/mods/16062/",
+            "category": "Unknown",
+            "endorsed": "Undecided",
+            "tags": [
+                "NEW"
+            ]
+        },
+        "World Building - New Homestead Eternal": {
+            "taggedName": "World Building - New Homestead Eternal [Vanilla]",
+            "officialName": "New Homestead Eternal",
+            "homepage": "https://www.nexusmods.com/starfield/mods/14661/",
+            "category": "Unknown",
+            "endorsed": "Undecided",
+            "tags": [
+                "Vanilla"
+            ]
+        },
+        "YY - Apparel - Concept Art Sarah Outfit": {
+            "taggedName": "YY - Apparel - Concept Art Sarah Outfit [Vanilla] (Check why there is clipping)",
+            "officialName": "Concept Art Sarah Outfit - IDIMW",
+            "homepage": "https://www.nexusmods.com/starfield/mods/9597/",
+            "category": "Clothing",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ],
+            "comments": "Check why there is clipping."
+        },
+        "YY - Graphics - HUD - Enhanced Player Boostbar": {
+            "taggedName": "YY - Graphics - HUD - Enhanced Player Boostbar [Vanilla] (Does not do much)",
+            "officialName": "Enhanced Player Boostbar",
+            "homepage": "https://www.nexusmods.com/starfield/mods/537/",
+            "category": "User Interface",
+            "endorsed": "Endorsed",
+            "tags": [
+                "Vanilla"
+            ],
+            "comments": "Does not do much."
+        },
+        "YY - Patches - Baka Quick Full Saves": {
+            "taggedName": "YY - Patches - Baka Quick Full Saves [SFSE] (Takes too much disk space)",
+            "officialName": "Baka Quick Full Saves",
+            "homepage": "https://www.nexusmods.com/starfield/mods/1750/",
+            "category": "Miscellaneous",
+            "endorsed": "Endorsed",
+            "tags": [
+                "SFSE"
+            ],
+            "comments": "Takes too much disk space."
+        },
+        "YY - Patches - Real Time Form Patcher": {
+            "taggedName": "YY - Patches - Real Time Form Patcher [RTFP] [WaitForUpdate]",
+            "officialName": "Real Time Form Patcher (SFSE)",
+            "homepage": "https://www.nexusmods.com/starfield/mods/8324/",
+            "category": "Utilities",
+            "endorsed": "Undecided",
+            "tags": [
+                "RTFP",
+                "WaitForUpdate"
+            ]
+        },
+        "YY - Renaming - Clutter Description Overhaul - CDO": {
+            "taggedName": "YY - Renaming - Clutter Description Overhaul - CDO [RTFP] (Needs RTFP update)",
+            "officialName": "CDO - Clutter Description Overhaul",
+            "homepage": "https://www.nexusmods.com/starfield/mods/8676/",
+            "category": "User Interface",
+            "endorsed": "Undecided",
+            "tags": [
+                "RTFP"
+            ],
+            "comments": "Needs RTFP update."
+        },
+        "YY UI - Longer Ship Name": {
+            "taggedName": "YY UI - Longer Ship Name [SFSE] (Deprecated in SFSE)",
+            "officialName": "Longer Ship Outpost and Item Names",
+            "homepage": "https://www.nexusmods.com/starfield/mods/1635/",
+            "category": "Utilities",
+            "endorsed": "Undecided",
+            "tags": [
+                "SFSE"
+            ],
+            "comments": "Deprecated in SFSE."
+        }
+    }
+}
