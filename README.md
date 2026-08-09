@@ -82,6 +82,12 @@ There are two ways to place objects:
    Press the left and right mouse buttons to rotate the object. Press shift
    to cycle through horizontal and vertical rotation axis.
 
+### Selecting objects via console
+
+Getting an object right up "in your face" lets you select it more accurately in console. In that instance, if you can't move the object, TCL toggles clipping, and you can move toward it until it's literally in your face. Next, if you aren't certain the object is the one you want to modify, a simple angle change can tell you. Example; modangle Z 1. It will rotate the selected object just a smidge. If it's the right object, great, if not just reverse the change with modangle z -1. 
+
+[Source](https://www.nexusmods.com/starfield/mods/4024?tab=posts#comment-157855420)
+
 ### Dropping many items at once
 
 One quick way is to use the "Transfer all from category" feature and the [Galactic Junk Recycler][].
@@ -260,8 +266,10 @@ it today messes up the loading.
 
 ## Resources
 
+- [My list of mods][]
 - [How to use batch files][]
 
+[My list of mods]: /modlist/
 [How to use batch files]: https://steamcommunity.com/sharedfiles/filedetails/?id=3035637950
 [StarUI - Ship Builder]: https://www.nexusmods.com/starfield/mods/6402
 [Remove Reactor Class Requirement]: https://www.nexusmods.com/starfield/mods/1482
