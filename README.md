@@ -269,7 +269,7 @@ it today messes up the loading.
 - [My list of mods][]
 - [How to use batch files][]
 
-[My list of mods]: /modlist/
+[My list of mods]: /modlist/README.md
 [How to use batch files]: https://steamcommunity.com/sharedfiles/filedetails/?id=3035637950
 [StarUI - Ship Builder]: https://www.nexusmods.com/starfield/mods/6402
 [Remove Reactor Class Requirement]: https://www.nexusmods.com/starfield/mods/1482
