@@ -282,8 +282,8 @@ sTestFile1=Modname.esp
 ```
 
 I had added that line recently because a mod I installed included this in
-its installation instructions. f a mod tells you to add this, don't -
-it's not necessary anymore. It was the old way ol loading mods, and adding
+its installation instructions. If a mod tells you to add this, don't -
+it's not necessary anymore. It was the old way of loading mods, and adding
 it today messes up the loading.
 
 ## Resources
