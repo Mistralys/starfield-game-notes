@@ -106,6 +106,28 @@ into resources.
 
 [Galactic Junk Recycler]: https://creations.bethesda.net/fr/starfield/details/bb536404-9aed-4549-9e7d-1f0820e80103/Galactic_Junk_Recycler
 
+## Resource Gathering & Manufacturing
+
+### The Collection Outpost
+
+The idea is to set up multiple outposts in a system, which all send their resources to a central collection outpost that is used to send the resources out of the system to the main manufacturing outpost. Since in-system transport does not cost any Helium-3, only a single outpost needs Helium.
+
+- 1 collection outpost per solar system.
+- Ideally, choose a planet with Helium-3 to fuel the cargo link.
+- Regular cargo links for each outpost in the system.
+- All in-system outposts have a cargo link to send to this outpost.
+- Can be a pure collection outpost that gathers no resources itself.
+- Build one inter-system cargo link.
+- Send the resources to the manufacturing outpost with the inter-system cargo link.
+
+### The Manufacturing Outpost
+
+The idea is to have one outpost where all resources converge, making it possible to manufacture any of the products you're aiming for.
+
+- All collection outposts send their resources here.
+- Build inter-system cargo links to connect each of the collection outposts.
+- Set up the production chains.
+
 ## Modding 
 
 ### Vortex, Creations, both?
